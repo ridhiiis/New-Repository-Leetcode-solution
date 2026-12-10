@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0209-minimum-size-subarray-sum) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 ## Sliding Window
