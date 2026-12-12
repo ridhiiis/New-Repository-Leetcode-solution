@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0904-fruit-into-baskets) |
 ## Two Pointers
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0844-backspace-string-compare](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0844-backspace-string-compare) |
 ## Divide and Conquer
@@ -176,4 +178,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0005-longest-palindromic-substring) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/ridhiiis/New-Repository-Leetcode-solution/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
