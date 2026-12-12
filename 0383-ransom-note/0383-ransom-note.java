@@ -1,16 +1,16 @@
 class Solution {
     public boolean canConstruct(String ransomNote, String magazine) {
-        StringBuilder sb = new StringBuilder(magazine);
-
-        for(char ch : ransomNote.toCharArray()){
-            int index = sb.indexOf(String.valueOf(ch));
-            if(index == -1){
-                return  false;
-            }
-
-            sb.deleteCharAt(index);
+        int[] count = new int[26];
+        for(int i=0;i<magazine.length();i++){
+            count[magazine.charAt(i) - 'a']++;
         }
-        return true;
- 
+        for(int i=0;i<ransomNote.length();i++){
+            count[ransomNote.charAt(i) - 'a']--;
+        
+        if(count[ransomNote.charAt(i)-'a']<0){
+            return false;
+        }
+    }
+    return true;
     }
 }
